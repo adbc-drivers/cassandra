@@ -596,6 +596,7 @@ func (s *CassandraTests) TestSelect() {
 
 type CassandraTestSuite struct {
 	suite.Suite
+
 	hosts    string
 	keyspace string
 	ctx      context.Context

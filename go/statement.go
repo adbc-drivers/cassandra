@@ -37,6 +37,7 @@ import (
 
 type statementImpl struct {
 	driverbase.StatementImplBase
+
 	connectionImpl *connectionImpl
 	query          string
 	pageSize       int
